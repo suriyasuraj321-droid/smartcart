@@ -1,0 +1,4 @@
+{
+  "name": "SmartCart",
+  "description": "A modern grocery list application with a built-in price calculator. Built with React, Tailwind CSS, and Framer Motion, SmartCart features smooth animations, persistent storage, and automatic cost calculations to enhance your shopping experience."
+}
